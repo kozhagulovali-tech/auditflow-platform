@@ -1,0 +1,43 @@
+
+# Environment and local runtime configuration
+.env
+.env.*
+!.env.example
+config.local.js
+*.local.json
+
+# Secrets and credentials
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+credentials.json
+secrets.json
+service-account*.json
+
+# Dependencies and build output
+node_modules/
+.next/
+dist/
+build/
+coverage/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+
+# IDE and operating system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Supabase local state
+.supabase/
+supabase/.branches/
+supabase/.temp/
